@@ -8,7 +8,7 @@
 
 **What's happening here?**
 
-Your composer.json probably has a requirement like this: `drupal/drupal-extension:~3.3.0`, and it also has a requirement like `acquia/lightning_dev:8.x-1.x-dev`.
+Your composer.json probably has a requirement like this: `drupal/drupal-extension:~3.3.0`, and it _also_ has a requirement like `acquia/lightning_dev:8.x-1.x-dev`. This combination is creating a version conflict.
 
 **What should I do?**
 

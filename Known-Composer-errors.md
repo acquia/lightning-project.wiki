@@ -13,6 +13,6 @@ Your composer.json probably has a requirement like this: `drupal/drupal-extensio
 **What should I do?**
 
 You have a few options (choose one):
-1. Remove the dependency on acquia/lightning_dev (`composer remove --dev acquia/lightning_dev`)
+1. Remove the dependency on acquia/lightning_dev (`composer remove --dev acquia/lightning_dev`). This package contains special developer tools used by the Lightning team, so if you are not actually contributing to Lightning, removing it is probably the preferred option.
 2. Remove the dependency on drupal/drupal-extension; it will be brought in by acquia/lightning_dev (`composer remove --dev drupal/drupal-extension`)
 3. Change your constraint for drupal/drupal-extension to make it compatible with acquia/lightning-dev (`composer require --dev drupal/drupal-extension:^3.4.0`)

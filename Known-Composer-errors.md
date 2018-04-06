@@ -1,10 +1,10 @@
-# I ran `composer update` and I got...
+## I ran `composer update` and I got...
 
-## Your requirements could not be resolved to an installable set of packages.
+### Your requirements could not be resolved to an installable set of packages.
 
 `acquia/lightning_dev dev-8.x-1.x requires drupal/drupal-extension ^3.4.0 -> satisfiable by drupal/drupal-extension[3.4.x-dev].`
 
-**What's going on here?**
+**What's happening here?**
 Your composer.json probably has a requirement like this: `drupal/drupal-extension:~3.3.0`, and it also has a requirement like `acquia/lightning_dev:8.x-1.x-dev`.
 
 **What should I do?**
